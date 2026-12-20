@@ -1,4 +1,4 @@
-# きのうより / Warmer or Colder?
+# サムアツ / Warmer or Colder?
 
 Japanese and English support and privacy pages for the app “Warmer or Colder?”. Plain HTML/CSS, no build step or external runtime dependencies.
 
