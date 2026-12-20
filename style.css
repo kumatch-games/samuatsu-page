@@ -195,5 +195,8 @@ details p{padding:0 20px 22px}
 .document h1{font-size:1.4rem}
 .button{width:100%}
 }
+@media(max-width:420px){.header-inner{flex-wrap:wrap}
+nav{max-width:100%;justify-content:flex-start}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 }
